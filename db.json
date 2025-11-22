@@ -1,0 +1,403 @@
+{
+  "users": [
+    {
+      "id": "834e",
+      "email": "safuhh12324466e55114@gmail.com",
+      "pass": "Safvan123@",
+      "role": "user",
+      "status": "active"
+    },
+    {
+      "id": "4932",
+      "email": "admin@gmail.com",
+      "pass": "Safvanmkd123@",
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "id": "2aa1",
+      "email": "admin123@gmail.com",
+      "pass": "Safvanmkd123@",
+      "role": "user",
+      "status": "active"
+    },
+    {
+      "id": "e1b8",
+      "email": "Safvanmkd123@gmail.com",
+      "pass": "Safvanmkd123@",
+      "role": "user",
+      "status": "active"
+    },
+    {
+      "id": "c7ef",
+      "email": "admin12345@gmail.com",
+      "pass": "Safvanmkd123@",
+      "role": "user",
+      "status": "active"
+    },
+    {
+      "id": "9d26",
+      "email": "admin2222@gmail.com",
+      "pass": "Safvanmkd123@",
+      "role": "user",
+      "status": "active"
+    },
+    {
+      "id": "42d6",
+      "email": "loyd123@gmail.com",
+      "pass": "Safvanmkd123@",
+      "role": "user",
+      "status": "active"
+    },
+    {
+      "id": "05a7",
+      "name": "safvan",
+      "email": "safvban123@gmail.com",
+      "password": "safvanmkd123",
+      "orders": [
+        {
+          "id": 1763695670633,
+          "userId": "05a7",
+          "items": [
+            {
+              "productId": "1",
+              "name": " kunafa chocolate",
+              "price": 299,
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 299,
+          "shippingDetails": {
+            "name": "wekbfb",
+            "address": "addlkdndaesklm",
+            "city": "wqodjkqwdjqwkdj",
+            "postalCode": "qwd;kjqwdj",
+            "phone": "621868916478"
+          },
+          "orderDate": "2025-11-21T03:27:50.633Z",
+          "status": "Pending"
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "8f85",
+      "email": "safvanmkd123@gmail.com",
+      "pass": "Safvanmkd1233@",
+      "role": "user",
+      "status": "active"
+    }
+  ],
+  "products": [
+    {
+      "name": " kunafa chocolates",
+      "price": "2990",
+      "description": "Decadent chocolate infused with the rich, nutty flavor of Kunafa, offering a sweet, creamy bite with hints of saffron and pistachio.",
+      "image": "https://dhananjayfoods.com/cdn/shop/files/3.png?v=1737470390",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Almond chocolate",
+      "price": "199",
+      "description": "Crunchy roasted almonds coated in smooth, creamy chocolate for the perfect nutty-sweet indulgence.",
+      "image": "https://www.meiji.com/global/food/common/img/chocolate/chocolate_11.jpg",
+      "images": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500"
+    },
+    {
+      "id": "3",
+      "name": "Dark Chocolate",
+      "price": 399,
+      "description": "Intensely rich dark chocolate crafted from premium cocoa, delivering a bold, smooth flavor with every indulgent bite.",
+      "image": "https://www.daynmerry.com/wp-content/uploads/2018/07/orange-slic-600x600.jpg",
+      "images": "https://www.beyerschocolates.com/wp-content/uploads/2022/10/7KBC003_Slabs_Sultry-Dark.jpg"
+    },
+    {
+      "id": "5",
+      "name": "White Chocolate",
+      "price": 250,
+      "description": "buttery, sweet, no cocoa solids",
+      "image": "https://www.daynmerry.com/wp-content/uploads/2018/07/white-chocolate-600x600.jpg",
+      "images": "https://cocoatini.in/cdn/shop/files/NewProject_63.jpg?v=1746359296"
+    },
+    {
+      "name": "Nutty Chocolate",
+      "price": 159,
+      "description": "chocolates with almonds, hazelnuts, cashews, etc.",
+      "image": "https://static.wixstatic.com/media/9429a1_c1b6440e59234575b7489502b93eee06~mv2.jpg/v1/fill/w_520,h_520,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/9429a1_c1b6440e59234575b7489502b93eee06~mv2.jpg",
+      "id": "6"
+    },
+    {
+      "name": "Truffles22",
+      "price": "199",
+      "description": "soft, ganache-filled chocolate balls, often coated.",
+      "image": "https://chocolateshopbd.com/wp-content/uploads/2025/08/Amul-Dark-Chocolate-125-gm-600x600.png",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "name": "Caramel Chocolate",
+      "price": 399,
+      "description": "chocolate with gooey caramel inside.",
+      "image": "https://cdn.shopify.com/s/files/1/0523/9934/1736/files/510aWof8iRL._SL1000.jpg?v=1693558165",
+      "images": "https://noblefoods.in/wp-content/uploads/2022/05/heidi-salted-caramel-cocoa-dark-chocolate-bar-low-calorie-1.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Chocolate Bars",
+      "price": 119,
+      "description": "plain or flavored bars for snacking.",
+      "image": "https://shop.hersheys.com/on/demandware.static/-/Sites-master-us/default/dw4938ccbe/images/hi-res/034000195411_1.jpg",
+      "images": "https://images.apollo247.in/pub/media/catalog/product/N/E/NES0262_1.jpg?tr=q-80,f-webp,w-400,dpr-3,c-at_max%20400w"
+    },
+    {
+      "id": "10",
+      "name": "Chocolate Fudge",
+      "price": 250,
+      "description": "rich, dense, chewy chocolate squares.",
+      "image": "https://i5.walmartimages.com/asr/14efa9d4-0fde-40d8-9110-c019c2fc1dbe.ff7a4dea665651713557ed95627b7023.jpeg",
+      "images": "https://cococart.in/cdn/shop/products/81brqBDG6IL._SL1500.jpg?v=1709719460&width=1946"
+    },
+    {
+      "id": "11",
+      "name": " Dark Chocolate ",
+      "price": 119,
+      "description": "plain or flavored bars for snacking.",
+      "image": "https://m.media-amazon.com/images/I/81EAqP0D0+L.jpg",
+      "images": "https://www.jiomart.com/images/product/original/490432631/cadbury-bournville-fruit-nut-50-dark-chocolate-80-g-product-images-o490432631-p490432631-7-202407172014.jpg?im=Resize=(1000,1000)"
+    }
+  ],
+  "cart": [
+    {
+      "id": "38c3",
+      "userId": "4932",
+      "productId": "2",
+      "name": "Almond chocolate",
+      "price": "199",
+      "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500",
+      "quantity": 5
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "b539",
+      "userId": "4932",
+      "productId": "2",
+      "name": "Almond chocolate",
+      "price": "199",
+      "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500"
+    }
+  ],
+  "delivery": [
+    {
+      "id": "0816",
+      "userId": "4932",
+      "name": "safvan",
+      "place": "palakkad",
+      "number": "1243567890",
+      "payment": "Credit",
+      "items": [
+        {
+          "id": "38c3",
+          "userId": "4932",
+          "productId": "2",
+          "name": "Almond chocolate",
+          "price": "199",
+          "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500",
+          "quantity": 6
+        }
+      ],
+      "date": "2025-11-21T08:54:12.473Z",
+      "userEmail": "admin@gmail.com",
+      "products": [
+        {
+          "id": "38c3",
+          "name": "Almond chocolate",
+          "quantity": 6,
+          "price": "199",
+          "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500"
+        }
+      ],
+      "totalPay": 1194,
+      "status": "delivered",
+      "deliveryName": "safvan",
+      "deliveryPlace": "palakkad"
+    },
+    {
+      "id": "0a0f",
+      "userId": "8f85",
+      "name": "safvan",
+      "place": "palakkad",
+      "number": "8590872362",
+      "payment": "Credit",
+      "items": [
+        {
+          "name": " kunafa chocolate",
+          "price": 299,
+          "description": "Decadent chocolate infused with the rich, nutty flavor of Kunafa, offering a sweet, creamy bite with hints of saffron and pistachio.",
+          "image": "https://dhananjayfoods.com/cdn/shop/files/3.png?v=1737470390",
+          "id": "1"
+        }
+      ],
+      "date": "2025-11-21T14:45:08.566Z",
+      "userEmail": "safvanmkd123@gmail.com",
+      "products": [
+        {
+          "id": "1",
+          "name": " kunafa chocolate",
+          "quantity": 1,
+          "price": 299,
+          "image": "https://dhananjayfoods.com/cdn/shop/files/3.png?v=1737470390"
+        }
+      ],
+      "totalPay": 299,
+      "status": "pending",
+      "deliveryName": "safvan",
+      "deliveryPlace": "palakkad"
+    },
+    {
+      "id": "8e10",
+      "userId": "4932",
+      "name": "adfafd",
+      "place": "seffeefw",
+      "number": "1221211212",
+      "payment": "Credit",
+      "items": [
+        {
+          "id": "2",
+          "name": "Almond chocolate",
+          "price": "199",
+          "description": "Crunchy roasted almonds coated in smooth, creamy chocolate for the perfect nutty-sweet indulgence.",
+          "image": "https://www.meiji.com/global/food/common/img/chocolate/chocolate_11.jpg",
+          "images": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500"
+        }
+      ],
+      "date": "2025-11-22T03:59:40.853Z",
+      "userEmail": "admin@gmail.com",
+      "products": [
+        {
+          "id": "2",
+          "name": "Almond chocolate",
+          "quantity": 1,
+          "price": "199",
+          "image": "https://www.meiji.com/global/food/common/img/chocolate/chocolate_11.jpg"
+        }
+      ],
+      "totalPay": 199,
+      "status": "cancelled",
+      "deliveryName": "adfafd",
+      "deliveryPlace": "seffeefw"
+    },
+    {
+      "id": "3ae6",
+      "userId": "4932",
+      "name": "adasdffd",
+      "place": "sdfsdfsedf",
+      "number": "1212121212",
+      "payment": "Credit",
+      "items": [
+        {
+          "id": "11",
+          "name": " Dark Chocolate ",
+          "price": 119,
+          "description": "plain or flavored bars for snacking.",
+          "image": "https://m.media-amazon.com/images/I/81EAqP0D0+L.jpg",
+          "images": "https://www.jiomart.com/images/product/original/490432631/cadbury-bournville-fruit-nut-50-dark-chocolate-80-g-product-images-o490432631-p490432631-7-202407172014.jpg?im=Resize=(1000,1000)"
+        }
+      ],
+      "date": "2025-11-22T04:52:28.752Z"
+    }
+  ],
+  "checkout": [
+    {
+      "id": "fe5a",
+      "userId": "4932",
+      "cart": [
+        {
+          "id": "071c",
+          "userId": "4932",
+          "productId": "2",
+          "name": "Almond chocolate",
+          "price": "199",
+          "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500",
+          "quantity": 116
+        }
+      ]
+    },
+    {
+      "id": "e939",
+      "userId": "4932",
+      "cart": [
+        {
+          "id": "3e82",
+          "userId": "4932",
+          "productId": "3",
+          "name": "Dark Chocolate",
+          "price": 399,
+          "image": "https://www.beyerschocolates.com/wp-content/uploads/2022/10/7KBC003_Slabs_Sultry-Dark.jpg",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "6063",
+      "userId": "4932",
+      "cart": [
+        {
+          "id": "38c3",
+          "userId": "4932",
+          "productId": "2",
+          "name": "Almond chocolate",
+          "price": "199",
+          "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "f1a2",
+      "userId": "4932",
+      "cart": [
+        {
+          "id": "38c3",
+          "userId": "4932",
+          "productId": "2",
+          "name": "Almond chocolate",
+          "price": "199",
+          "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "8fed",
+      "userId": "4932",
+      "cart": [
+        {
+          "id": "38c3",
+          "userId": "4932",
+          "productId": "2",
+          "name": "Almond chocolate",
+          "price": "199",
+          "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "5d41",
+      "userId": "4932",
+      "cart": [
+        {
+          "id": "38c3",
+          "userId": "4932",
+          "productId": "2",
+          "name": "Almond chocolate",
+          "price": "199",
+          "image": "https://gojapanned.com/cdn/shop/files/StrawberryShortcake_88bb9344-b872-4681-a7e7-7829b24d36ee.png?v=1746680907&width=1500",
+          "quantity": 4
+        }
+      ]
+    }
+  ]
+}

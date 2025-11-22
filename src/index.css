@@ -1,0 +1,12 @@
+@import "tailwindcss";
+/* index.css */
+body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-background {
+  background: linear-gradient(0deg, #6F3803, #3E2814);
+  min-height: 100vh;
+}
+
